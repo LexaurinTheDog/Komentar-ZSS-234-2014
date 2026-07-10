@@ -18,3 +18,7 @@
 
 ## Vazby
 [ZUUSC 312/2002](/home/vojtech/Komentar-ZUUSC-312-2002/) (paralela ÚSC), [ZP 262/2006](/home/vojtech/Komentar-ZP-262-2006/), 218/2002 (zrušený starý ZSZ).
+
+## Zásady z místní judikatury
+
+- [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.
