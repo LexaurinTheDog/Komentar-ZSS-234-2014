@@ -144,3 +144,153 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | vláda stanoví; orgán může; vydá; rozhodne | [§ 5](https://e-sbirka.gov.cz/sb/2014/234#par_5); [§ 7](https://e-sbirka.gov.cz/sb/2014/234#par_7); [§ 23](https://e-sbirka.gov.cz/sb/2014/234#par_23) |
 | Oprávnění a povinnost | musí; je oprávněn; je oprávněna; je povinen | [§ 5](https://e-sbirka.gov.cz/sb/2014/234#par_5); [§ 9](https://e-sbirka.gov.cz/sb/2014/234#par_9); [§ 17](https://e-sbirka.gov.cz/sb/2014/234#par_17); [§ 35](https://e-sbirka.gov.cz/sb/2014/234#par_35); [§ 66](https://e-sbirka.gov.cz/sb/2014/234#par_66) |
 | Domněnky, fikce a účinkové konstrukce | považuje se za | [§ 9](https://e-sbirka.gov.cz/sb/2014/234#par_9); [§ 67a](https://e-sbirka.gov.cz/sb/2014/234#par_67a); [§ 186](https://e-sbirka.gov.cz/sb/2014/234#par_186); [§ 188](https://e-sbirka.gov.cz/sb/2014/234#par_188) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu zákon č. 234/2014 Sb., o státní službě (ZSS) — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Deontická logika rozeznává tři základní **objektivní modality**, jimiž norma kvalifikuje jednání svého adresáta: **příkaz** (jednání je povinné — *musí být*), **zákaz** (jednání je zapovězené — *nesmí být*, tj. povinnost zdržet se) a **dovolení** (jednání je právem aprobované, ale nikoli vynutitelné — *smí být*). Tyto tři operátory jsou vzájemně převoditelné (zákaz je příkaz opomenutí, dovolení je negace zákazu) a tvoří logickou kostru každého normativního textu. ZSS jako veřejnoprávní status služebního poměru pracuje se všemi třemi v hustém proplétání: ukládá povinnosti služebnímu úřadu i zaměstnanci, zapovídá jednání ohrožující depolitizaci a nestrannost a zároveň otevírá diskreční prostor služebnímu orgánu.
+
+Zvláštní postavení mají **zmocnění** (kompetenční normy). Nejsou příkazem ani dovolením v pravém smyslu — nekvalifikují chování soukromé osoby, nýbrž **zakládají pravomoc** určitého orgánu vytvářet právní následky (vydat podzákonný předpis, rozhodnout, schválit systemizaci, zřídit orgán). V terminologii Hartově jde o „normy sekundární", které propůjčují právní moc; jejich porušením není protiprávní jednání, nýbrž nedostatek pravomoci či neplatnost aktu. ZSS je zmocněními prostoupen na dvou úrovních: normativní (zmocnění vlády k nařízení podle § 5 odst. 2) a rozhodovací (kompetence služebního orgánu podle § 10 odst. 2 a § 72 odst. 1).
+
+Vedle objektivních modalit stojí **subjektivní modality** — párové kategorie **oprávnění** a **povinnost**, spjaté vztahem **korelativity**: oprávnění jednoho subjektu (nárok na plat, právo nahlížet do spisu) má zpravidelně protějšek v povinnosti subjektu druhého (povinnost úřadu plnit). Normativní výrazy, jimiž zákon modality vyjadřuje, nejsou libovolné: „musí", „je povinen", „se koná/stanoví/převede" signalizují příkaz; „nesmí", „nelze", „pouze" zákaz; „může", „lze", „je oprávněn" dovolení či oprávnění; „stanoví nařízením", „schvaluje", „rozhoduje" zmocnění.
+
+Poslední skupinou jsou **domněnky a fikce**. Právní domněnka (praesumptio) předpokládá existenci určité skutečnosti a rozděluje důkazní břemeno; je-li **vyvratitelná**, lze ji protidůkazem zvrátit, je-li **nevyvratitelná**, protidůkaz se nepřipouští. **Fikce** (fictio iuris) jde dál — prohlašuje za existující (nebo neexistující) něco, co objektivně neplatí, a činí tak zpravidla formulací „považuje se za". ZSS užívá fikcí střídmě, ale funkčně nosně: fikce postavení náměstka člena vlády (§ 9 odst. 7), fikce neexistence poměru od počátku (§ 74a odst. 4) a organizační fikce zařazení služební komise do Úřadu vlády (§ 162a odst. 8).
+
+### Příkaz
+
+Příkaz je v ZSS nejčastější modalitou statusového práva: ukládá povinné jednání buď služebnímu úřadu (vystavit průkaz, konat výběrové řízení), nebo zakládá kogentní režim (stanovit zkušební dobu, obsah hodnocení), od nějž se nelze dohodou odchýlit. Charakteristická je bezpodmínečná formulace v oznamovacím způsobu se zvratným tvarem („se koná", „se stanoví", „se převede", „zařadí se") nebo s modálním „musí". Tento gramatický automatismus je záměrný — vylučuje uvážení tam, kde zákon chrání buď rovný přístup k službě, nebo právní jistotu zaměstnance.
+
+Zvláštní podskupinou jsou příkazy **automatického (nucleárního) následku** — § 61 odst. 1 (převedení) a § 62 odst. 1 (zařazení mimo výkon služby). Nastane-li zákonná podmínka (nemožnost konat službu na dosavadním místě), následek nastupuje bez prostoru pro volbu; služební orgán jen provádí to, co zákon přikazuje. Tím ZSS staví ochranný mechanismus kariérní stability nad organizační pružnost úřadu, byť s časovými limity (3 měsíce, § 62 odst. 1).
+
+Kogentnost příkazů podtrhuje i judikatura: u zkušební doby NSS zdůraznil, že zákon „neposkytoval žádný prostor" pro odchylný výklad a stanovení zkušební doby bylo povinností služebního orgánu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 5 odst. 4 | musí být vždy stanoven | „pro služební místo musí být vždy stanoven obor služby, v němž je vykonávána nejnáročnější činnost podle odstavce 1" | Povinné přiřazení oboru dle nejnáročnější činnosti |
+| § 24 odst. 1 | se koná | „Na obsazení volného služebního místa se koná výběrové řízení." | Obligatorní výběrové řízení jako pojistka rovného přístupu |
+| § 29 odst. 1 | se stanoví | „Státnímu zaměstnanci se při přijetí do služebního poměru stanoví zkušební doba v délce 6 měsíců." | Kogentní šestiměsíční zkušební doba |
+| § 61 odst. 1 | se převede | „Státní zaměstnanec se převede na jiné služební místo v témže služebním úřadě, na kterém je služba pro něj vhodná" | Automatické převedení na vhodné místo |
+| § 62 odst. 1 | zařadí se | „zařadí se mimo výkon služby, nejdéle však na 3 měsíce" | Přikázané dočasné zařazení mimo výkon služby |
+| § 154 odst. 1 | vystaví | „Služební úřad, v němž státní zaměstnanec vykonává službu, vystaví státnímu zaměstnanci služební průkaz." | Povinnost vydat identifikační doklad |
+| § 155 odst. 4 | musí obsahovat | „Služební hodnocení musí obsahovat závěr o tom, zda státní zaměstnanec dosahoval ve službě" | Povinná obsahová náležitost hodnocení |
+
+- *NSS* [7 Ads 245/2024 - 45](judikatura/NSS-7-Ads-245-2024-45.md) — rozsudek, 16. 4. 2025 (§ 29, kogentnost zkušební doby)
+  > „Bylo tedy povinností služebního orgánu v rámci rozhodnutí o přijetí do služebního poměru stanovit stěžovatelce zkušební dobu podle § 29 odst. 2 zákona o státní službě"
+
+### Zákaz
+
+Zákaz vyjadřuje ZSS třemi typy výrazů: přímým „nesmí" (§ 66 odst. 3, § 80), negací dovolení „nelze" (§ 17 odst. 5, § 156a odst. 2) a **restriktivním „pouze"** (§ 22, § 154 odst. 2), který zákaz konstruuje pozitivně — připouští jen taxativně vymezený okruh a vše ostatní zapovídá. Právě konstrukce „lze ... pouze" je typická pro účelová a personální omezení: brání svévolnému nakládání s personální kapacitou (§ 17 odst. 5), s obsahem čipu služebního průkazu (§ 154 odst. 2) i s okruhem přijatelných osob (§ 22).
+
+Nejsilnějším zákazem zákona je **depolitizační § 80** — absolutní zákaz výkonu jakékoli stranické funkce představeným po celou dobu trvání služebního poměru. Nejde o pouhé omezení výkonu služby, nýbrž o zásah do politických práv, jejž Listina výslovně předvídá (čl. 44) a jenž je ústavně aprobovaný právě pro zaměstnance státní správy ve funkcích, které zákon určí. Vedle něj stojí procesní zákaz § 156a odst. 2 (vyloučení opakovaných námitek), který uzavírá interní přezkum hodnocení jednou instancí, a časový zákaz § 66 odst. 3 (nucené zastupování nesmí překročit 180 dnů ročně) jako ochrana zaměstnance před trvalým přetěžováním.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 17 odst. 5 | nelze použít | „podle schválené systemizace nelze použít pro jiný účel" | Účelová vázanost míst a prostředků systemizací |
+| § 22 | lze přijmout pouze | „Do služebního poměru lze přijmout pouze osobu, u které lze předpokládat, že bude ve službě dodržovat demokratické zásady ústavního pořádku České republiky" | Ústavně-loajální vstupní filtr |
+| § 66 odst. 3 | nesmí překročit | „Doba zastupování nesmí překročit 180 dnů v kalendářním roce" | Časový limit nuceného zastupování |
+| § 80 | nesmí vykonávat | „Představený nesmí po dobu trvání služebního poměru vykonávat žádnou funkci v politické straně nebo v politickém hnutí." | Absolutní depolitizační zákaz |
+| § 154 odst. 2 | lze nahrát pouze | „Do kontaktního elektronického čipu nebo jiného nosiče informací lze nahrát pouze elektronické prostředky využívané při výkonu služby nebo v souvislosti s ním." | Účelové omezení obsahu čipu (minimalizace) |
+| § 156a odst. 2 | nelze podat další námitky | „Proti upravenému služebnímu hodnocení nelze podat další námitky." | Uzavření interního přezkumu jednou instancí |
+
+- *NSS* [11 Ad 8/2020 - 77](judikatura/NSS-11-Ad-8-2020-77.md) — rozsudek, 3. 12. 2020 (§ 80, ústavní základ zákazu)
+  > „Zákonodárce využil prostoru omezit toto právo pouze v případě příslušníků ozbrojených sil, příslušníků bezpečnostních sborů a zaměstnanců státní správy (podle ustanovení § 80 zákona č. 234/2014 Sb., o státní službě nesmí představený po dobu trvání služebního poměru vykonávat žádnou funkci v politické straně nebo v politickém hnutí)"
+- *NSS* [11 Ad 18/2021 - 41](judikatura/NSS-11-Ad-18-2021-41.md) — rozsudek, 21. 4. 2022 (§ 156a odst. 2, vyloučení opakovaných námitek)
+  > „Podání opakovaných námitek proti opravnému hodnocení je ze zákona vyloučeno, konkrétně ustanovením § 156a odst. 2 poslední věta zákona o státní službě"
+
+### Dovolení
+
+Dovolení otevírá adresátovi (typicky služebnímu orgánu) prostor pro uvážení výrazy „může", „lze". Je klíčové odlišit dovolení jako **diskreci orgánu** (§ 7 odst. 2 „může přiznat", § 165 odst. 1 „může být prvním úkonem") od dovolení jako **možnosti zaměstnance** vázané na jeho projev vůle (§ 67 odst. 1 „může být vyslán ... s jeho písemným souhlasem", § 68 „lze na jeho žádost povolit"). V prvním případě dovolení nezakládá zaměstnancův nárok — přiznání vyššího označení podle § 7 odst. 2 je milostí, nikoli právem; ve druhém je dovolení nástrojem ochrany autonomie zaměstnance, neboť bez jeho souhlasu (§ 67) nebo žádosti (§ 68) následek nenastane.
+
+Zvláštní je **procesní dovolení § 165 odst. 1** — odchylka od § 46 správního řádu, jež umožňuje vydat rozhodnutí jako první úkon v řízení. Tím zákon připouští efektivní rozhodování z moci úřední ve věcech služby, aniž by adresát musel být předem vyrozuměn o zahájení. NSS toto dovolení chrání před samoúčelným zpochybňováním: kdyby bylo lze rozhodnutí napadat jen proto, že účastník neměl možnost nahlédnout do podkladů, znamenalo by to faktickou nemožnost institut využívat.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 7 odst. 2 | může přiznat | „Služební orgán může přiznat státnímu zaměstnanci zařazenému do 6. až 9. platové třídy služební označení vyšší referent" | Diskreční přiznání vyššího označení bez nároku |
+| § 67 odst. 1 | může být vyslán | „Státní zaměstnanec může být s jeho písemným souhlasem vyslán na území jiného státu na předem určenou dobu k výkonu služby v zahraničí." | Vyslání do zahraničí vázané na písemný souhlas |
+| § 68 | lze povolit | „Státnímu zaměstnanci lze na jeho žádost povolit kratší služební dobu." | Možnost kratší služební doby na žádost |
+| § 157 odst. 1 | může podat stížnost | „Státní zaměstnanec může podat ve věcech výkonu služby a ve věcech služebního poměru, s výjimkou věcí podle § 159 odst. 2 písm. j), písemnou stížnost služebnímu orgánu." | Subsidiární ochranný nástroj |
+| § 165 odst. 1 | může být prvním úkonem | „Vydání rozhodnutí může být prvním úkonem v řízení." | Odchylka od § 46 SŘ; rozhodnutí bez oznámení zahájení |
+
+- *NSS* [17 Ad 18/2024 - 49](judikatura/NSS-17-Ad-18-2024-49.md) — rozsudek, 26. 5. 2025 (§ 165 odst. 1, rozhodnutí jako první úkon)
+  > „rozhodování ve věcech služby, ve kterém standardně může být dle § 165 odst. 1 služebního zákona vydáno rozhodnutí jako první úkon v řízení"
+
+### Zmocnění (kompetenční normy)
+
+Zmocnění v ZSS působí na dvou rovinách. **Normativní zmocnění** propůjčuje pravomoc tvořit podzákonné právo — § 5 odst. 2 zmocňuje vládu vymezit nařízením obory služby jako klasifikační systém; jde o klasickou delegaci normotvorby s ústavním základem v čl. 78 Ústavy. **Rozhodovací a organizační zmocnění** zakládá pravomoc individuálních aktů: § 10 odst. 2 činí ze služebního orgánu veřejnoprávní analogii statutárního orgánu zaměstnavatele („jedná a rozhoduje"), § 72 odst. 1 jej zmocňuje rozhodnout o skončení poměru, § 168 odst. 4 zmocňuje odvolací orgán k nepřímému přezkumu podkladového hodnocení a § 162a odst. 1 zřizuje a zmocňuje služební komisi.
+
+Vrcholovým zmocněním je **§ 17 odst. 3** — schválení systemizace vládou. Systemizace je jediným zákonným titulem k existenci služebních míst; bez ní žádné místo právně „neexistuje". Právě proto je pravomoc svěřena vládě jako celku. Judikatura z povahy systemizace jako kompetenčního (vnitřně-organizačního) aktu dovozuje **omezený rozsah soudního přezkumu**: rozhodnutí o systemizaci je závazným podkladem, který soudy přezkoumávají jen zdrženlivě — zda byl přijat zákonně, sledoval legitimní cíl a nenese znaky účelovosti či šikany.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 5 odst. 2 | stanoví nařízením | „Vláda stanoví nařízením obory služby." | Delegace normotvorby k vymezení oborů služby |
+| § 10 odst. 2 | jedná a rozhoduje | „Služební orgán jedná a rozhoduje ve věcech služebního poměru." | Rozhodovací kompetence služebního orgánu |
+| § 17 odst. 3 | schvaluje vláda | „Systemizaci schvaluje vláda na následující kalendářní rok." | Vrcholná pravomoc schválit personální rámec |
+| § 72 odst. 1 | rozhodne | „Služební orgán rozhodne o skončení služebního poměru, jestliže" | Kompetence rozhodnout o skončení poměru |
+| § 162a odst. 1 | Zřizuje se ... rozhoduje o | „Zřizuje se služební komise. Služební komise rozhoduje o odvolání ze služebního místa představeného podle § 60 odst. 1 písm. c)" | Zřízení a kompetence depolitizovaného odvolacího orgánu |
+| § 168 odst. 4 | lze přezkoumat | „lze přezkoumat i služební hodnocení, které bylo podkladem pro vydání rozhodnutí" | Nepřímý přezkum hodnocení v odvolání |
+
+- *NSS* [7 Ads 409/2021 - 55](judikatura/NSS-7-Ads-409-2021-55.md) — rozsudek, 25. 8. 2023 (§ 17, zdrženlivý přezkum systemizace)
+  > „Z této judikatury vyplývá, že rozhodnutí o systemizaci je závazným podkladem pro rozhodování ve věcech služby ve smyslu § 75 odst. 2 větě druhé soudního řádu správního. Při jeho přezkumu však správní soudy musí zachovávat zdrženlivost."
+
+### Oprávnění a povinnost (subjektivní modality)
+
+Oprávnění a povinnost jsou dvě strany téže mince — **korelativní pár**, v němž právu jednoho odpovídá povinnost druhého. ZSS oba póly rozpouští po celém statusu služebního poměru. Na straně **oprávnění** převažují výrazy „má nárok" (§ 74a odst. 1 odbytné, § 75 odst. 1 plat při nezákonném skončení), „přísluší" (§ 106 odst. 1 plat při překážkách na straně úřadu), „mají právo" (§ 153 odst. 5 nahlížení do spisu) a „může podat" (§ 156a odst. 1 námitky). Zvláštním případem je **negativní vymezení oprávnění** v § 23 odst. 2 („není nárok") — zákon výslovně vylučuje subjektivní veřejné právo na přijetí a potvrzuje diskreční povahu konstitutivního rozhodnutí. Formulačně blízké, ale obsahově kompetenční je § 9 odst. 1 („je oprávněn"), jenž vymezuje řídicí pravomoc představeného jako obsah jeho postavení.
+
+Na straně **povinnosti** stojí přímé „je povinen" (§ 66 odst. 1 zastupovat, § 153 odst. 3 oznámit změnu do 8 dnů) a normativně nabité znění **služebního slibu** (§ 32 odst. 2 „budu se řídit"), jehož složení je konstitutivní podmínkou trvání poměru. Korelativita je zde patrná: povinnosti zaměstnance zastupovat (§ 66 odst. 1) odpovídá jeho nárok na vyšší plat, oznamovací povinnosti (§ 153 odst. 3) odpovídá právo úřadu na aktuální evidenci a naopak právu nahlížet do spisu (§ 153 odst. 5) odpovídá povinnost úřadu spis zpřístupnit — informační sebeurčení zaměstnance a povinnost správce se prolínají.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 9 odst. 1 | je oprávněn | „Představeným je státní zaměstnanec, který je oprávněn vést podřízené státní zaměstnance, ukládat jim služební úkoly" | Řídicí pravomoc jako obsah postavení představeného |
+| § 23 odst. 2 | není nárok | „Na přijetí do služebního poměru, zařazení na služební místo a na jmenování na služební místo představeného není nárok." | Vyloučení subjektivního práva na přijetí |
+| § 74a odst. 1 | má nárok | „Státní zaměstnanec má při skončení služebního poměru na dobu neurčitou z důvodu podle § 74 odst. 1 písm. g) nárok na výplatu odbytného" | Nárok na odbytné z organizačních důvodů |
+| § 75 odst. 1 | má nárok | „Státní zaměstnanec má nárok na plat a na dovolenou za dobu od neplatného skončení služebního poměru do doby zařazení k výkonu služby" | Nárok na plat při nezákonném skončení |
+| § 106 odst. 1 | přísluší plat | „Za dobu, po kterou nemohl státní zaměstnanec konat službu pro překážky na straně služebního úřadu, mu přísluší plat." | Nárok na plat při překážkách na straně úřadu |
+| § 153 odst. 5 | mají právo nahlížet | „Státní zaměstnanec a bývalý státní zaměstnanec mají právo nahlížet do svého osobního spisu, činit si z něj výpisy a na náklady služebního úřadu z něho požadovat opisy listin." | Přístup k vlastnímu spisu (informační sebeurčení) |
+| § 156a odst. 1 | může podat námitky do 15 dnů | „Státní zaměstnanec může podat proti služebnímu hodnocení námitky do 15 dnů ode dne seznámení se služebním hodnocením." | Kvazi-opravný prostředek s prekluzivní lhůtou |
+| § 32 odst. 2 | budu se řídit | „Slibuji na svou čest a svědomí, že při výkonu státní služby se budu řídit právními a služebními předpisy" | Konstitutivní služební slib |
+| § 66 odst. 1 | je povinen | „Státní zaměstnanec je povinen na základě příkazu zastupovat představeného nebo státního zaměstnance na služebním místě zařazeném ve vyšší platové třídě" | Povinnost zastupovat s nárokem na vyšší plat |
+| § 153 odst. 3 | je povinen oznámit do 8 dnů | „Státní zaměstnanec je povinen oznámit služebnímu orgánu změnu v osobních údajích obsažených v osobním spisu do 8 dnů ode dne, kdy k ní došlo nebo kdy se o ní dozvěděl." | Aktualizační povinnost s pevnou lhůtou |
+
+### Domněnky a fikce
+
+ZSS užívá výhradně **fikcí** (nikoli vyvratitelných domněnek) a činí tak formulací „považuje se za". Fikce zde plní tři odlišné funkce. **Statusová (funkčně omezená) fikce** § 9 odst. 7 propůjčuje vrchnímu řediteli sekce pro účely zastupování na jednáních postavení náměstka člena vlády, aniž mění jeho skutečné služební zařazení — fikce působí jen ad hoc a účelově. **Sankční fikce** § 74a odst. 4 prohlašuje nově vzniklý poměr za neexistující od počátku, nevrátí-li zaměstnanec při opětovném nástupu vyplacené odbytné; jde o retroaktivní právní následek, jenž odbytné funkčně proměňuje v podmíněné plnění. **Organizační fikce** § 162a odst. 8 zařazuje služební komisi pro vymezené účely do Úřadu vlády, čímž jí zajišťuje materiální a personální zázemí, aniž narušuje autonomii jejího rozhodování.
+
+Společné všem třem je, že nepřipouštějí protidůkaz — nejde o rozdělení důkazního břemene jako u domněnky, nýbrž o normativní příkaz „hledět na věc jako by". Právě proto zákonodárce fikce užívá střídmě a vždy s pevně vymezeným účelem („pro tyto účely", „přitom"), aby zabránil jejich přelévání mimo zamýšlený rámec.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 9 odst. 7 | považuje se za | „přitom se považuje za náměstka člena vlády" | Funkčně omezená fikce postavení náměstka |
+| § 74a odst. 4 | se považuje | „služební nebo pracovní poměr se považuje od počátku za neexistující" | Sankční fikce neexistence poměru od počátku |
+| § 162a odst. 8 | se považuje za | „Služební komise se pro tyto účely považuje za organizační jednotku Úřadu vlády." | Organizační fikce zajišťující zázemí komise |
+
+### Modality v systému předpisu — jak se v klíčových institutech kombinují
+
+Modality v ZSS nepůsobí izolovaně; jednotlivé instituty jsou teprve jejich **skladbou**. Ilustrativní je institut **systemizace**: zmocnění vlády ji schválit (§ 17 odst. 3, „schvaluje vláda") je doplněno zákazem účelového přesunu míst a prostředků (§ 17 odst. 5, „nelze použít pro jiný účel"). Zmocnění tak vytváří kompetenci a zákaz ji zevnitř svazuje účelovou vázaností. Kompetenční povaha aktu se promítá do jeho přezkumu — systemizace a organizační změny jsou akty obecné povahy mířící na fungování správy jako celku, nikoli na konkrétní osobu.
+
+- *NSS* [5 As 5/2024 - 36](judikatura/NSS-5-As-5-2024-36.md) — rozsudek, 24. 5. 2024 (§ 17, § 19, obecná povaha systemizace)
+  > „Pokud jsou systemizace a změna organizace interními organizačními akty mající obecnou povahu – míří na řádné fungování veřejné správy jako celku, nemohou mířit též na konkrétní osoby, tj. na stěžovatele, jakkoli lze připustit, že v daném čase byla jeho osoba určitelná"
+
+Druhým příkladem skladby je institut **služebního hodnocení**: příkaz obsahové náležitosti (§ 155 odst. 4, „musí obsahovat") — oprávnění zaměstnance bránit se (§ 156a odst. 1, „může podat námitky do 15 dnů") — zákaz opakované obrany (§ 156a odst. 2, „nelze podat další námitky") — a konečně zmocnění odvolacího orgánu přezkoumat hodnocení jako podklad (§ 168 odst. 4, „lze přezkoumat"). Modality zde tvoří uzavřený procesní řetězec: povinnost úřadu — právo zaměstnance — prekluze — nepřímý přezkum.
+
+Třetím příkladem je **vstup do služby**: zákaz-filtr přijmout „pouze osobu" s předpokladem ústavní loajality (§ 22) se pojí s příkazem konat výběrové řízení (§ 24 odst. 1) a s negativním oprávněním „není nárok" na přijetí (§ 23 odst. 2). Rovný přístup (příkaz) je tak vyvážen diskrecí orgánu (absence nároku) a hodnotovým filtrem (zákaz). Konečně **věci služby** jsou vymezeny taxativně: dovolení podat stížnost (§ 157 odst. 1) i rozhodovací kompetence (§ 10 odst. 2, § 72 odst. 1) se pohybují jen v rámci zákonného výčtu věcí, mimo nějž pravomoc chybí.
+
+- *NSS* [8 A 85/2019 - 57](judikatura/NSS-8-A-85-2019-57.md) — rozsudek, 26. 2. 2020 (§ 159, taxativnost výčtu věcí služby)
+  > „Rozhodování o náhradě újmy na zdraví nelze podřadit pod žádnou z položek tohoto výčtu, a jelikož tento výčet je zcela zjevně výčtem taxativním, nelze ani rozsah položek rozšiřovat."
+
+### Přehledová tabulka — modalita → typické normativní výrazy → reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+|---|---|---|
+| Příkaz | musí, se koná / se stanoví / se převede / zařadí se, vystaví, musí obsahovat | § 5 odst. 4, § 24 odst. 1, § 29 odst. 1, § 61 odst. 1, § 62 odst. 1, § 154 odst. 1, § 155 odst. 4 |
+| Zákaz | nesmí, nelze, lze ... pouze | § 17 odst. 5, § 22, § 66 odst. 3, § 80, § 154 odst. 2, § 156a odst. 2 |
+| Dovolení | může, lze, může být | § 7 odst. 2, § 67 odst. 1, § 68, § 157 odst. 1, § 165 odst. 1 |
+| Zmocnění | stanoví nařízením, schvaluje, jedná a rozhoduje / rozhodne, zřizuje se, lze přezkoumat | § 5 odst. 2, § 10 odst. 2, § 17 odst. 3, § 72 odst. 1, § 162a odst. 1, § 168 odst. 4 |
+| Oprávnění | je oprávněn, má nárok, přísluší, mají právo, může podat, není nárok | § 9 odst. 1, § 23 odst. 2, § 74a odst. 1, § 75 odst. 1, § 106 odst. 1, § 153 odst. 5, § 156a odst. 1 |
+| Povinnost | je povinen, budu se řídit, je povinen oznámit do 8 dnů | § 32 odst. 2, § 66 odst. 1, § 153 odst. 3 |
+| Domněnky a fikce | považuje se za, se považuje | § 9 odst. 7, § 74a odst. 4, § 162a odst. 8 |
