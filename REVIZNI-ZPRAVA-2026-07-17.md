@@ -1,0 +1,438 @@
+<!-- LEGAL-REVISION-REPORT:BEGIN id=7190497bc47dcdb62d36 generator=2026-07-17.4 -->
+# Revizní zpráva — 17. 7. 2026
+
+## Rozsah doplnění
+
+- Naplánované revizní bloky: **92**.
+- Bloky z kurátorovaných záznamů: **0**.
+- Provenienční koncepty bez věcné revize: **92**.
+- Jednotky místního předpisu bez komentářového kotevního nadpisu: **133**.
+- Diagnostická upozornění: **0**.
+
+## Metoda a omezení
+
+Generátor zachovává každý původní bajt a pouze vkládá označené bloky. Automaticky ověřuje identitu a znění místního předpisového zdroje. Bez kurátorovaného záznamu nevytváří doktrinální závěry, nepřiřazuje judikaturu ani literaturu a blok ponechává ve stavu `koncept`. Označení `revidováno` vyžaduje nejméně dvě deklarovaná kola kontroly a existující místní soubory ke všem ověřovaným rozhodnutím.
+
+## Doplněné jednotky
+
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 1; marker `237db98ceced77a175f6`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 2; marker `dee65459375ff949d05d`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 3; marker `238694e5599b8b3cde4f`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 4; marker `0abb409a75acae94c125`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 5; marker `108f283f0bcac5f6428a`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 6; marker `0bfa138bc6614d26b1af`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 7; marker `56abf3583c07a29c2973`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 9; marker `8d6a2d087d21c55324b6`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 10; marker `6cba31cc1519da99522d`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 11; marker `847df26a02ca19dd77cd`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 12; marker `d2107aefbeb1965a4a54`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 14; marker `1d47eee30f93b41d293f`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 16; marker `89786fa19003689283f4`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 15; marker `a71b9e84fcf96152a125`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 13; marker `ab3412389e82ffa8fd2b`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 17; marker `fe776bd53dabe025f0f9`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 18; marker `8a8016a3d3099fb9d967`; koncept — pouze provenience.
+- `01-cast-1a-zaklady-sluzba-statni-zamestnanec.md` — § 19; marker `b59fc50af69c6cc7d9cc`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 77; marker `572e7c71c11a76ba1f4f`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 78; marker `8cc66949db740fb6a853`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 79; marker `bf2ca2aba9cb97924dc0`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 86; marker `b07b1264326abca0101e`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 88; marker `0d33c0b11802d709e65a`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 89; marker `3994b017e7737b655e62`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 90; marker `29aa5ccac5f573a55623`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 123; marker `958600bcf4dab59d56c3`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 122; marker `d9e6688bb59900e05a18`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 127; marker `9335d310990be1e6c900`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 128; marker `97abc8eac9aab874d1e2`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 126; marker `e860b7d460af039898dc`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 144; marker `a8a5a2183bd7a1fe3812`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 145; marker `a0b616f7a03a9b384d2e`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 146; marker `c056b976865f6b6ce0cf`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 147; marker `6448120f4baac8f3587d`; koncept — pouze provenience.
+- `02-cast-1b-vykon-sluzba-narsta-skoneni.md` — § 148; marker `55ac90e24b866d198f06`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 153; marker `49b6ac0685bd0216c3f8`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 154; marker `e8b03239f6e0fb6f44af`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 155; marker `aaaf7049f99847a6b85a`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 156; marker `cb23b8d73280eaada6f1`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 156a; marker `252ebf6f8c3fcfec69d3`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 157; marker `4a09c761bbaf2caa5945`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 158; marker `64bbf2b9b731adae483c`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 159; marker `a687d7f72875cb9d5d86`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 160; marker `cac8aa6623ce95e80f81`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 161; marker `4235c2a64c1ea0b6a90b`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 162; marker `bae77e5cd958261e68e6`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 162a; marker `65e92806baac4e36a1e5`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 163; marker `639362079e300d46a77b`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 165; marker `80dc47fcace0b628d5c9`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 166; marker `f70e8d7e701654597913`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 167; marker `0f27c79908fdce6e6c75`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 168; marker `466e159a221e50f23ace`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 170; marker `465781374b13acfd5e73`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 171; marker `22484120b29fe373f3dd`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 172; marker `c43ae7ab1a50bef1a011`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 173; marker `05cdd906180eaca43c95`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 174; marker `5d89a60bab3bbe0f9358`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 175; marker `3b8746f7d40f000bc324`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 176; marker `d31a5c6d1dc329a7c6ca`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 177; marker `3f21d7e0ca4ad7f47faf`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 179; marker `be98617b873b7181b009`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 180; marker `9976f8d5a64b6e9e11bd`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 181; marker `aa4eafe934fe34391334`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 182; marker `d03dbfa06b2e2a783cda`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 183; marker `6bbe1bac70cfea4f7e7e`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 183a; marker `0f800fb4967769189b42`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 183b; marker `fe013e765ee7882f66b6`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 183c; marker `6c06882685c2b8a6716b`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 184; marker `b493c3a09b108bdd0c78`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 185; marker `05c4f0af61fefb61bdac`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 186; marker `aeb0cfcfd3cfd8034af1`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 187; marker `4db22233af6360557c19`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 188; marker `e86877f0e5e581bbfc7c`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 189; marker `1a3b3906c9d5f81ce381`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 193; marker `7612a41a0c0f579066ab`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 192; marker `8de480ecfef0a0573f6c`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 190; marker `c4abb29ffab171753b7d`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 190a; marker `ebdeb5d4cb94f8709258`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 191; marker `f6b681ce245541774439`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 194; marker `3d02f7beefa2c0424e1a`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 195; marker `c601d065e581a834f28f`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 195a; marker `e22e10eab1135e17bf33`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 196; marker `e097f21ed10dc39710d7`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 197; marker `cffc985d38845f52e44d`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 198; marker `98996daf96574ee84ac0`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 199; marker `0ce3e0ab50f5511419df`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 200; marker `991738c442f1241fbdef`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 201; marker `10f97ece0b4e1456429a`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 202; marker `1f1ddc2183780a12f59a`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 203; marker `c761b611b95988e183bb`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 204; marker `bea5bbcb8dfa16b07c7d`; koncept — pouze provenience.
+- `03-kary-spory-zaverecna.md` — § 205; marker `67dfd6ec7ff814253ac2`; koncept — pouze provenience.
+
+## Citace označené jako neověřené
+
+- § 1: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 2: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 3: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 4: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 6: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 7: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 9: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 10: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 11: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 12: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 14: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 16: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 15: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 13: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 17: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 18: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 19: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 77: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 78: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 79: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 86: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 88: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 89: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 90: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 123: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 122: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 127: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 128: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 126: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 144: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 145: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 146: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 147: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 148: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 153: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 154: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 155: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 156: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 156a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 157: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 158: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 159: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 160: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 161: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 162: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 162a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 163: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 165: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 166: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 167: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 168: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 170: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 171: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 172: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 173: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 174: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 175: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 176: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 177: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 179: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 180: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 181: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 182: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 183: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 183a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 183b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 183c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 184: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 185: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 186: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 187: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 188: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 189: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 193: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 192: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 190: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 190a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 191: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 194: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 195: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 195a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 196: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 197: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 198: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 199: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 200: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 201: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 202: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 203: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 204: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 205: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+
+## Otevřené otázky
+
+- Bez kotevního nadpisu: 234/2014 Sb., § 9a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 20.
+- Bez kotevního nadpisu: 234/2014 Sb., § 21.
+- Bez kotevního nadpisu: 234/2014 Sb., § 22.
+- Bez kotevního nadpisu: 234/2014 Sb., § 23.
+- Bez kotevního nadpisu: 234/2014 Sb., § 24.
+- Bez kotevního nadpisu: 234/2014 Sb., § 25.
+- Bez kotevního nadpisu: 234/2014 Sb., § 25a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 26.
+- Bez kotevního nadpisu: 234/2014 Sb., § 27.
+- Bez kotevního nadpisu: 234/2014 Sb., § 28.
+- Bez kotevního nadpisu: 234/2014 Sb., § 28a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 28b.
+- Bez kotevního nadpisu: 234/2014 Sb., § 28c.
+- Bez kotevního nadpisu: 234/2014 Sb., § 29.
+- Bez kotevního nadpisu: 234/2014 Sb., § 30.
+- Bez kotevního nadpisu: 234/2014 Sb., § 30a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 31.
+- Bez kotevního nadpisu: 234/2014 Sb., § 32.
+- Bez kotevního nadpisu: 234/2014 Sb., § 33.
+- Bez kotevního nadpisu: 234/2014 Sb., § 34.
+- Bez kotevního nadpisu: 234/2014 Sb., § 34a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 35.
+- Bez kotevního nadpisu: 234/2014 Sb., § 36.
+- Bez kotevního nadpisu: 234/2014 Sb., § 37.
+- Bez kotevního nadpisu: 234/2014 Sb., § 38.
+- Bez kotevního nadpisu: 234/2014 Sb., § 39.
+- Bez kotevního nadpisu: 234/2014 Sb., § 40.
+- Bez kotevního nadpisu: 234/2014 Sb., § 41.
+- Bez kotevního nadpisu: 234/2014 Sb., § 42.
+- Bez kotevního nadpisu: 234/2014 Sb., § 42a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 42b.
+- Bez kotevního nadpisu: 234/2014 Sb., § 42c.
+- Bez kotevního nadpisu: 234/2014 Sb., § 43.
+- Bez kotevního nadpisu: 234/2014 Sb., § 44.
+- Bez kotevního nadpisu: 234/2014 Sb., § 45.
+- Bez kotevního nadpisu: 234/2014 Sb., § 46.
+- Bez kotevního nadpisu: 234/2014 Sb., § 47.
+- Bez kotevního nadpisu: 234/2014 Sb., § 48.
+- Bez kotevního nadpisu: 234/2014 Sb., § 49.
+- Bez kotevního nadpisu: 234/2014 Sb., § 50.
+- Bez kotevního nadpisu: 234/2014 Sb., § 51.
+- Bez kotevního nadpisu: 234/2014 Sb., § 52.
+- Bez kotevního nadpisu: 234/2014 Sb., § 53.
+- Bez kotevního nadpisu: 234/2014 Sb., § 54.
+- Bez kotevního nadpisu: 234/2014 Sb., § 55.
+- Bez kotevního nadpisu: 234/2014 Sb., § 56.
+- Bez kotevního nadpisu: 234/2014 Sb., § 57.
+- Bez kotevního nadpisu: 234/2014 Sb., § 58.
+- Bez kotevního nadpisu: 234/2014 Sb., § 60.
+- Bez kotevního nadpisu: 234/2014 Sb., § 60a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 61.
+- Bez kotevního nadpisu: 234/2014 Sb., § 62.
+- Bez kotevního nadpisu: 234/2014 Sb., § 66.
+- Bez kotevního nadpisu: 234/2014 Sb., § 67.
+- Bez kotevního nadpisu: 234/2014 Sb., § 67a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 68.
+- Bez kotevního nadpisu: 234/2014 Sb., § 69.
+- Bez kotevního nadpisu: 234/2014 Sb., § 70.
+- Bez kotevního nadpisu: 234/2014 Sb., § 71.
+- Bez kotevního nadpisu: 234/2014 Sb., § 72.
+- Bez kotevního nadpisu: 234/2014 Sb., § 73.
+- Bez kotevního nadpisu: 234/2014 Sb., § 73a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 74.
+- Bez kotevního nadpisu: 234/2014 Sb., § 74a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 75.
+- Bez kotevního nadpisu: 234/2014 Sb., § 76.
+- Bez kotevního nadpisu: 234/2014 Sb., § 80.
+- Bez kotevního nadpisu: 234/2014 Sb., § 81.
+- Bez kotevního nadpisu: 234/2014 Sb., § 83.
+- Bez kotevního nadpisu: 234/2014 Sb., § 84.
+- Bez kotevního nadpisu: 234/2014 Sb., § 85.
+- Bez kotevního nadpisu: 234/2014 Sb., § 98.
+- Bez kotevního nadpisu: 234/2014 Sb., § 99.
+- Bez kotevního nadpisu: 234/2014 Sb., § 100.
+- Bez kotevního nadpisu: 234/2014 Sb., § 101.
+- Bez kotevního nadpisu: 234/2014 Sb., § 102.
+- Bez kotevního nadpisu: 234/2014 Sb., § 103.
+- Bez kotevního nadpisu: 234/2014 Sb., § 104.
+- Bez kotevního nadpisu: 234/2014 Sb., § 104a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 105.
+- Bez kotevního nadpisu: 234/2014 Sb., § 106.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107b.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107c.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107d.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107e.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107f.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107g.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107h.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107i.
+- Bez kotevního nadpisu: 234/2014 Sb., § 107j.
+- Bez kotevního nadpisu: 234/2014 Sb., § 108.
+- Bez kotevního nadpisu: 234/2014 Sb., § 109.
+- Bez kotevního nadpisu: 234/2014 Sb., § 110.
+- Bez kotevního nadpisu: 234/2014 Sb., § 111.
+- Bez kotevního nadpisu: 234/2014 Sb., § 112.
+- Bez kotevního nadpisu: 234/2014 Sb., § 113.
+- Bez kotevního nadpisu: 234/2014 Sb., § 114.
+- Bez kotevního nadpisu: 234/2014 Sb., § 114a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 115.
+- Bez kotevního nadpisu: 234/2014 Sb., § 116.
+- Bez kotevního nadpisu: 234/2014 Sb., § 117.
+- Bez kotevního nadpisu: 234/2014 Sb., § 117a.
+- Bez kotevního nadpisu: 234/2014 Sb., § 118.
+- Bez kotevního nadpisu: 234/2014 Sb., § 119.
+- Bez kotevního nadpisu: 234/2014 Sb., § 120.
+- Bez kotevního nadpisu: 234/2014 Sb., § 121.
+- Bez kotevního nadpisu: 234/2014 Sb., § 129.
+- Bez kotevního nadpisu: 234/2014 Sb., § 130.
+- Bez kotevního nadpisu: 234/2014 Sb., § 131.
+- Bez kotevního nadpisu: 234/2014 Sb., § 132.
+- Bez kotevního nadpisu: 234/2014 Sb., § 133.
+- Bez kotevního nadpisu: 234/2014 Sb., § 134.
+- Bez kotevního nadpisu: 234/2014 Sb., § 135.
+- Bez kotevního nadpisu: 234/2014 Sb., § 136.
+- Bez kotevního nadpisu: 234/2014 Sb., § 137.
+- Bez kotevního nadpisu: 234/2014 Sb., § 138.
+- Bez kotevního nadpisu: 234/2014 Sb., § 139.
+- Bez kotevního nadpisu: 234/2014 Sb., § 140.
+- Bez kotevního nadpisu: 234/2014 Sb., § 141.
+- Bez kotevního nadpisu: 234/2014 Sb., § 142.
+- Bez kotevního nadpisu: 234/2014 Sb., § 143.
+- Bez kotevního nadpisu: 234/2014 Sb., § 149.
+- Bez kotevního nadpisu: 234/2014 Sb., § 150.
+- Bez kotevního nadpisu: 234/2014 Sb., § 151.
+- Bez kotevního nadpisu: 234/2014 Sb., § 152.
+- Bez kotevního nadpisu: 234/2014 Sb., § 178.
+- Bez kotevního nadpisu: 234/2014 Sb., § 206.
+- Bez kotevního nadpisu: 234/2014 Sb., § 207.
+- Bez kotevního nadpisu: 234/2014 Sb., Příloha 1.
+- Bez kotevního nadpisu: 234/2014 Sb., Příloha 2.
+
+## Návrhy commit messages
+
+`komentar(doplnění): přidat revizní bloky z místních zdrojů (2026-07-17)`
+- `komentar(§ 1): doplnit provenienční revizní koncept`
+- `komentar(§ 2): doplnit provenienční revizní koncept`
+- `komentar(§ 3): doplnit provenienční revizní koncept`
+- `komentar(§ 4): doplnit provenienční revizní koncept`
+- `komentar(§ 5): doplnit provenienční revizní koncept`
+- `komentar(§ 6): doplnit provenienční revizní koncept`
+- `komentar(§ 7): doplnit provenienční revizní koncept`
+- `komentar(§ 9): doplnit provenienční revizní koncept`
+- `komentar(§ 10): doplnit provenienční revizní koncept`
+- `komentar(§ 11): doplnit provenienční revizní koncept`
+- `komentar(§ 12): doplnit provenienční revizní koncept`
+- `komentar(§ 14): doplnit provenienční revizní koncept`
+- `komentar(§ 16): doplnit provenienční revizní koncept`
+- `komentar(§ 15): doplnit provenienční revizní koncept`
+- `komentar(§ 13): doplnit provenienční revizní koncept`
+- `komentar(§ 17): doplnit provenienční revizní koncept`
+- `komentar(§ 18): doplnit provenienční revizní koncept`
+- `komentar(§ 19): doplnit provenienční revizní koncept`
+- `komentar(§ 77): doplnit provenienční revizní koncept`
+- `komentar(§ 78): doplnit provenienční revizní koncept`
+- `komentar(§ 79): doplnit provenienční revizní koncept`
+- `komentar(§ 86): doplnit provenienční revizní koncept`
+- `komentar(§ 88): doplnit provenienční revizní koncept`
+- `komentar(§ 89): doplnit provenienční revizní koncept`
+- `komentar(§ 90): doplnit provenienční revizní koncept`
+- `komentar(§ 123): doplnit provenienční revizní koncept`
+- `komentar(§ 122): doplnit provenienční revizní koncept`
+- `komentar(§ 127): doplnit provenienční revizní koncept`
+- `komentar(§ 128): doplnit provenienční revizní koncept`
+- `komentar(§ 126): doplnit provenienční revizní koncept`
+- `komentar(§ 144): doplnit provenienční revizní koncept`
+- `komentar(§ 145): doplnit provenienční revizní koncept`
+- `komentar(§ 146): doplnit provenienční revizní koncept`
+- `komentar(§ 147): doplnit provenienční revizní koncept`
+- `komentar(§ 148): doplnit provenienční revizní koncept`
+- `komentar(§ 153): doplnit provenienční revizní koncept`
+- `komentar(§ 154): doplnit provenienční revizní koncept`
+- `komentar(§ 155): doplnit provenienční revizní koncept`
+- `komentar(§ 156): doplnit provenienční revizní koncept`
+- `komentar(§ 156a): doplnit provenienční revizní koncept`
+- `komentar(§ 157): doplnit provenienční revizní koncept`
+- `komentar(§ 158): doplnit provenienční revizní koncept`
+- `komentar(§ 159): doplnit provenienční revizní koncept`
+- `komentar(§ 160): doplnit provenienční revizní koncept`
+- `komentar(§ 161): doplnit provenienční revizní koncept`
+- `komentar(§ 162): doplnit provenienční revizní koncept`
+- `komentar(§ 162a): doplnit provenienční revizní koncept`
+- `komentar(§ 163): doplnit provenienční revizní koncept`
+- `komentar(§ 165): doplnit provenienční revizní koncept`
+- `komentar(§ 166): doplnit provenienční revizní koncept`
+- `komentar(§ 167): doplnit provenienční revizní koncept`
+- `komentar(§ 168): doplnit provenienční revizní koncept`
+- `komentar(§ 170): doplnit provenienční revizní koncept`
+- `komentar(§ 171): doplnit provenienční revizní koncept`
+- `komentar(§ 172): doplnit provenienční revizní koncept`
+- `komentar(§ 173): doplnit provenienční revizní koncept`
+- `komentar(§ 174): doplnit provenienční revizní koncept`
+- `komentar(§ 175): doplnit provenienční revizní koncept`
+- `komentar(§ 176): doplnit provenienční revizní koncept`
+- `komentar(§ 177): doplnit provenienční revizní koncept`
+- `komentar(§ 179): doplnit provenienční revizní koncept`
+- `komentar(§ 180): doplnit provenienční revizní koncept`
+- `komentar(§ 181): doplnit provenienční revizní koncept`
+- `komentar(§ 182): doplnit provenienční revizní koncept`
+- `komentar(§ 183): doplnit provenienční revizní koncept`
+- `komentar(§ 183a): doplnit provenienční revizní koncept`
+- `komentar(§ 183b): doplnit provenienční revizní koncept`
+- `komentar(§ 183c): doplnit provenienční revizní koncept`
+- `komentar(§ 184): doplnit provenienční revizní koncept`
+- `komentar(§ 185): doplnit provenienční revizní koncept`
+- `komentar(§ 186): doplnit provenienční revizní koncept`
+- `komentar(§ 187): doplnit provenienční revizní koncept`
+- `komentar(§ 188): doplnit provenienční revizní koncept`
+- `komentar(§ 189): doplnit provenienční revizní koncept`
+- `komentar(§ 193): doplnit provenienční revizní koncept`
+- `komentar(§ 192): doplnit provenienční revizní koncept`
+- `komentar(§ 190): doplnit provenienční revizní koncept`
+- `komentar(§ 190a): doplnit provenienční revizní koncept`
+- `komentar(§ 191): doplnit provenienční revizní koncept`
+- `komentar(§ 194): doplnit provenienční revizní koncept`
+- `komentar(§ 195): doplnit provenienční revizní koncept`
+- `komentar(§ 195a): doplnit provenienční revizní koncept`
+- `komentar(§ 196): doplnit provenienční revizní koncept`
+- `komentar(§ 197): doplnit provenienční revizní koncept`
+- `komentar(§ 198): doplnit provenienční revizní koncept`
+- `komentar(§ 199): doplnit provenienční revizní koncept`
+- `komentar(§ 200): doplnit provenienční revizní koncept`
+- `komentar(§ 201): doplnit provenienční revizní koncept`
+- `komentar(§ 202): doplnit provenienční revizní koncept`
+- `komentar(§ 203): doplnit provenienční revizní koncept`
+- `komentar(§ 204): doplnit provenienční revizní koncept`
+- `komentar(§ 205): doplnit provenienční revizní koncept`
+
+<!-- LEGAL-REVISION-REPORT:END id=7190497bc47dcdb62d36 -->

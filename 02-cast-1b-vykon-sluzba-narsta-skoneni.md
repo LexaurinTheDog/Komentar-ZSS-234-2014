@@ -1186,6 +1186,100 @@ Mlčenlivost dle **jiných zákonů** (např. utajované informace dle zákona �
 
 **Typicky rozhodné důkazy / podklady:** doklady o jednání (dary, komunikace), usnesení o trestním stíhání, doklad o čerpání volna/dovolené, služební hodnocení, akt o zproštění mlčenlivosti.
 
+
+<!-- LEGAL-REVISION:BEGIN id=572e7c71c11a76ba1f4f generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 77
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Státní zaměstnanec je povinen
+>
+> - a) zachovávat při výkonu služby věrnost České republice,
+>
+> - b) vykonávat službu nestranně, v mezích svého oprávnění a zdržet se při výkonu služby všeho, co by mohlo ohrozit důvěru v jeho nestrannost,
+>
+> - c) při výkonu služby dodržovat právní předpisy vztahující se k jejímu výkonu, služební předpisy a příkazy k výkonu služby,
+>
+> - d) plnit služební úkoly osobně, řádně a včas,
+>
+> - e) absolvovat adaptační proces a prohlubovat si vzdělání podle pokynů služebního orgánu,
+>
+> - f) poskytovat informace o činnosti služebního úřadu podle zákona [[o svobodném přístupu k informacím|o svobodném přístupu k informacím]], jestliže to patří k jeho služebním úkolům,
+>
+> - g) zachovávat mlčenlivost o skutečnostech, o nichž se dověděl při výkonu služby, a které v zájmu služebního úřadu nelze sdělovat jiným osobám; to neplatí, pokud byl této povinnosti zproštěn; povinnost zachovávat mlčenlivost, která státnímu zaměstnanci vyplývá z jiného zákona, není dotčena,
+>
+> - h) zdržet se jednání, které by mohlo vést ke střetu veřejného zájmu se zájmy osobními, zejména nezneužívat informací nabytých v souvislosti s výkonem služby ve prospěch vlastní nebo jiného, jakož i nezneužívat postavení státního zaměstnance,
+>
+> - i) v souvislosti s výkonem služby nepřijímat dary nebo jiné výhody, s výjimkou darů nebo výhod poskytovaných služebním úřadem,
+>
+> - j) oznámit služebnímu orgánu, že je proti němu zahájeno trestní stíhání a v jaké věci,
+>
+> - k) zastupovat představeného nebo státního zaměstnance na služebním místě zařazeném ve vyšší platové třídě,
+>
+> - l) vykonávat službu ve výběrové komisi, zkušební komisi, jako mentor a v dalších orgánech zřizovaných služebním orgánem podle služebního předpisu,
+>
+> - m) zachovávat pravidla slušnosti vůči představeným, ostatním státním zaměstnancům a zaměstnancům ve správním úřadu a při úředním jednání,
+>
+> - n) plně využívat služební dobu k výkonu služby,
+>
+> - o) řádně hospodařit s prostředky svěřenými mu služebním úřadem a střežit a ochraňovat majetek, který mu byl svěřen, před poškozením, ztrátou, zničením a zneužitím,
+>
+> - p) při výkonu služby z jiného místa vykonávat službu pouze na místě sjednaném v dohodě o výkonu služby z jiného místa a dodržovat podmínky sjednané v této dohodě,
+>
+> - q) při úředním ústním nebo písemném jednání s fyzickými osobami nebo právnickými osobami sdělit své jméno, popřípadě jména, a příjmení, služební označení a název organizačního útvaru služebního úřadu, v němž je zařazen,
+>
+> - r) vykonávat službu při odvracení živelní pohromy nebo jiného hrozícího nebezpečí anebo se podílet na zmírnění jejich bezprostředních následků,
+>
+> - s) dodržovat pravidla etiky státního zaměstnance vydaná služebním předpisem.
+>
+> (2) Povinnosti podle odstavce 1 písm. a) a g) až j) je povinen státní zaměstnanec dodržovat, i když nevykonává službu.
+>
+> (3) Víra, náboženství ani politické nebo jiné smýšlení státního zaměstnance nesmějí být na újmu řádného a nestranného výkonu jeho služby.
+>
+> (4) Povinnosti zachovávat mlčenlivost o služebních věcech může státního zaměstnance zprostit služební orgán; vedoucího služebního úřadu může této povinnosti zprostit vedoucí nadřízeného služebního úřadu. Nemá-li služební úřad nadřízený služební úřad, může vedoucího služebního úřadu zprostit povinnosti zachovávat mlčenlivost nejvyšší státní tajemník.
+>
+> (5) Povinnosti zachovávat mlčenlivost o služebních věcech může nejvyššího státního tajemníka zprostit vláda nebo předseda vlády na základě pověření vlády.
+>
+> (6) Jiné zákony, které stanoví povinnost zachovávat mlčenlivost, nejsou odstavci 4 a [[#§ 5|5]] dotčeny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 5
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=572e7c71c11a76ba1f4f -->
+
 ### § 78 — Povinnosti představeného
 
 **Výklad:**
@@ -1233,6 +1327,60 @@ Představený nese vedle obecných povinností dle § 77 navíc čtyři vůdcovs
 - [ ] Poskytuje podřízeným informace pro řádný výkon služby (písm. d)?
 
 **Typicky rozhodné důkazy / podklady:** záznamy o zadávání úkolů a hodnocení, svědectví podřízených, dokumentace BOZP, stížnost dle § 157.
+
+
+<!-- LEGAL-REVISION:BEGIN id=8cc66949db740fb6a853 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 78
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Představený je dále povinen
+>
+> - a) řídit a kontrolovat výkon služby podřízenými státními zaměstnanci, průběžně hodnotit výkon služby státních zaměstnanců a podílet se na jejich služebním hodnocení,
+>
+> - b) zachovávat pravidla slušnosti vůči podřízeným státním zaměstnancům a zaměstnancům,
+>
+> - c) plnit vůči podřízeným zaměstnancům povinnosti vedoucího zaměstnance podle [[zákoníku práce|zákoníku práce]],
+>
+> - d) poskytovat podřízeným státním zaměstnancům informace potřebné pro řádný výkon jejich služby.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8cc66949db740fb6a853 -->
 
 ### § 79 — Práva státního zaměstnance
 
@@ -1295,6 +1443,72 @@ Práva **f) a g)** mají kritický význam — tvoří **profesní ochranu** zam
 **Typicky rozhodné důkazy / podklady:** organizační řád a vymezení působnosti útvaru, doklad o oboru služby, vnitřní předpis o vyhrazených úkonech, písemné odmítnutí a stížnost.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=bf2ca2aba9cb97924dc0 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 79 — Práva státních zaměstnanců
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Státní zaměstnanci, kteří vykonávají službu v mezích oprávnění stanovených jinými právními předpisy, tímto zákonem a služebními předpisy, mají právo, aby jim služební úřad, v němž vykonávají službu, poskytoval podporu při výkonu služby.
+>
+> (2) Státní zaměstnanec má zejména právo
+>
+> - a) na vytvoření podmínek pro řádný výkon služby,
+>
+> - b) na to, aby mu byla ve služebním úřadu k dispozici odborná literatura vztahující se k jím vykonávanému oboru služby a k činnostem, které státní zaměstnanec vykonává,
+>
+> - c) na veřejné užívání služebního označení státního zaměstnance včetně služebního označení představeného nebo služebního orgánu,
+>
+> - d) na absolvování přípravy k vykonání obecné a zvláštní části úřednické zkoušky a prohlubování vzdělání,
+>
+> - e) na plat a platový postup; platová třída státního zaměstnance odpovídá služebnímu místu v oboru služby, na které je státní zaměstnanec zařazen nebo jmenován,
+>
+> - f) odmítnout vyřizovat služební úkoly, které nepatří do oboru služby, v němž vykonává službu; to neplatí, spadá-li služební úkol do působnosti organizačního útvaru, v němž je zařazeno jeho služební místo, a při přeložení,
+>
+> - g) odmítnout splnit služební úkol, který má podle jiného právního předpisu, služebního předpisu nebo příkazu splnit osobně představený; to neplatí v případě zastupování,
+>
+> - h) podat ve věcech výkonu služby a služebních vztahů stížnost,
+>
+> - i) domáhat se zákonným způsobem svých práv vyplývajících ze služebního poměru.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=bf2ca2aba9cb97924dc0 -->
 
 ### Omezení některých práv státních zaměstnanců (§§ 80–83)
 
@@ -1688,6 +1902,58 @@ Ocenění má formu pochvaly, věcného daru (max. 5 000 Kč/rok) a mimořádné
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=b07b1264326abca0101e generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 86 — Ocenění za příkladný výkon služby
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Služební orgán může státnímu zaměstnanci přiznat ocenění za příkladný výkon služby.
+>
+> (2) Oceněním za příkladnou službu je písemná pochvala nebo věcný dar.
+>
+> (3) Záznam o přiznání ocenění za příkladnou službu se založí do osobního spisu státního zaměstnance. Hodnota věcného daru nesmí překročit v kalendářním roce částku 5 000 Kč.
+>
+> (4) Služební orgán může státnímu zaměstnanci poskytnout peněžitou odměnu, kterou ocení významný skutek s projevem osobní odvahy a statečnosti nebo poskytnutí pomoci při předcházení, likvidaci nebo odstraňování událostí, při nichž může být ohrožen majetek, zdraví nebo život. Odměnu lze dále poskytnout i při životním nebo pracovním jubileu a při prvním skončení služebního poměru po přiznání invalidního důchodu pro invaliditu třetího stupně nebo po nabytí nároku na starobní důchod.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b07b1264326abca0101e -->
+
 ## ČÁST ČTVRTÁ — PORUŠENÍ POVINNOSTI STÁTNÍHO ZAMĚSTNANCE A DROBNÉ NEDOSTATKY VE SLUŽBĚ
 
 ### § 88 — Výtka za drobné nedostatky
@@ -1753,6 +2019,52 @@ Výtka je neformální výchovný nástroj za drobné nedostatky; ukládá ji p�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=0d33c0b11802d709e65a generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 88 — Výtka
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Drobné nedostatky ve službě může představený vyřídit tak, že je státnímu zaměstnanci ústně nebo písemně vytkne. Písemná výtka se založí do osobního spisu státního zaměstnance na dobu 1 roku; po uplynutí této doby se z osobního spisu státního zaměstnance vyřadí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0d33c0b11802d709e65a -->
+
 ### § 89 — Písemné napomenutí
 
 **Výklad:**
@@ -1808,6 +2120,54 @@ Písemné napomenutí lze uložit jen do 15 měsíců od porušení a po 18 měs
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3994b017e7737b655e62 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 89 — Písemné napomenutí za porušení povinnosti státního zaměstnance
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Služební orgán může uložit státnímu zaměstnanci písemné napomenutí za zaviněné porušení povinnosti vyplývající mu z právních předpisů, které se vztahují k výkonu služby, ze služebních předpisů a z příkazů k výkonu služby. Písemné napomenutí lze uložit nejpozději do 15 měsíců ode dne, kdy k porušení povinnosti došlo. Písemné napomenutí se založí do osobního spisu státního zaměstnance na dobu 18 měsíců, po uplynutí této doby se z osobního spisu státního zaměstnance vyřadí.
+>
+> (2) Písemné napomenutí nelze uložit nejvyššímu státnímu tajemníkovi, státnímu tajemníkovi a personálnímu řediteli sekce pro státní službu, pokud vykonává pravomoci nejvyššího státního tajemníka z důvodu, že služební místo nejvyššího státního tajemníka není obsazeno.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3994b017e7737b655e62 -->
+
 ### § 90 — Delegace úkonů
 
 Při postupu dle § 60 odst. 1 písm. c) (odvolání představeného), § 72 odst. 1 písm. b–d) (skončení rozhodnutím) a § 89 odst. 1 (napomenutí) **lze pověřit jednotlivými úkony, s výjimkou vydání rozhodnutí, státní zaměstnance**. Smysl: delegace přípravných procesních úkonů (sběr důkazů, sepsání protokolů), avšak **vlastní rozhodnutí musí vydat služební orgán** (nelze delegovat).
@@ -1849,6 +2209,52 @@ V řízeních dle § 60 odst. 1 písm. c), § 72 odst. 1 písm. b–d) a § 89 o
 **Typicky rozhodné důkazy / podklady:** pověření k úkonům, protokoly a podklady, vydané rozhodnutí a jeho podpis, doklad o příslušnosti služebního orgánu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=29aa5ccac5f573a55623 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 90
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Při postupu podle § 60 odst. 1 písm. c), § 72 odst. 1 písm. b) až d) a § 89 odst. 1 mohou být jednotlivými úkony, s výjimkou vydání rozhodnutí, pověřeni státní zaměstnanci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 60, § 72, § 89
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=29aa5ccac5f573a55623 -->
 
 ## ČÁST PÁTÁ — PODMÍNKY VÝKONU SLUŽBY
 
@@ -3153,6 +3559,104 @@ Pokud osoba **na žádost** nebo **s vědomím** zaměstnance poskytla **pomoc p
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=d9e6688bb59900e05a18 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 122
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Předcházení vzniku majetkové a nemajetkové újmy se řídí zákoníkem práce.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d9e6688bb59900e05a18 -->
+
+
+<!-- LEGAL-REVISION:BEGIN id=958600bcf4dab59d56c3 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 123
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Náhrada majetkové a nemajetkové újmy vzniklé služebnímu úřadu nebo státnímu zaměstnanci se řídí částí jedenáctou [[zákoníku práce|zákoníku práce]]. Plnění pracovních úkolů podle [[zákoníku práce|zákoníku práce]] se pro účely tohoto zákona považuje za plnění služebních úkolů. Pracovní úraz podle [[zákoníku práce|zákoníku práce]] se pro účely tohoto zákona považuje za služební úraz.
+>
+> (2) Služební úřad nahradí majetkovou újmu způsobenou státnímu zaměstnanci, pokud mu tato újma byla způsobena pro výkon služby. Náhrada této újmy se řídí občanským zákoníkem.
+>
+> (3) Služební úřad nahradí majetkovou a nemajetkovou újmu způsobenou osobě, která poskytla státnímu zaměstnanci na jeho žádost nebo s jeho vědomím pomoc při plnění jeho služebních úkolů; této odpovědnosti se zprostí jen tehdy, způsobí-li si poškozený tuto újmu úmyslně. Náhrada této újmy se řídí občanským zákoníkem.
+>
+> (4) Právní věci podle odstavců 1 až 3 projednává a rozhoduje soud v občanském soudním řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=958600bcf4dab59d56c3 -->
+
 ## ČÁST SEDMÁ — SOCIÁLNÍ ZAJIŠTĚNÍ STÁTNÍCH ZAMĚSTNANCŮ
 
 ### §§ 126–128 — Plat při dočasné neschopnosti k výkonu služby
@@ -3216,6 +3720,148 @@ Plat za prvních 14 dnů dočasné neschopnosti činí 60 % za dny výkonu služ
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o dočasné neschopnosti/karanténě, protokol o kontrole léčebného režimu, rozhodnutí o výši/snížení nemocenského, evidence dnů výkonu služby.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e860b7d460af039898dc generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 126
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Zdravotní pojištění, nemocenské pojištění a důchodové pojištění státních zaměstnanců upravují jiné zákony.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e860b7d460af039898dc -->
+
+
+<!-- LEGAL-REVISION:BEGIN id=9335d310990be1e6c900 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 127
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> Sociální zajištění státního zaměstnance zahrnuje plat při dočasné neschopnosti k výkonu služby.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9335d310990be1e6c900 -->
+
+
+<!-- LEGAL-REVISION:BEGIN id=97abc8eac9aab874d1e2 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 128 — Plat při dočasné neschopnosti k výkonu služby
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Státnímu zaměstnanci, který byl uznán dočasně neschopným k výkonu služby, přísluší v době prvních 14 dnů dočasné neschopnosti k výkonu služby za dny, které jsou dny výkonu služby, plat ve snížené výši, a to ve výši 60 %. Vznikne-li státnímu zaměstnanci v době dočasné neschopnosti k výkonu služby právo na plat podle věty první, nepřísluší mu současně plat z důvodu jiné překážky ve službě.
+>
+> (2) Plat stanovený podle odstavce 1 se snižuje o 50 %, jde-li o případy, kdy nemocenské podle právních předpisů [[o nemocenském pojištění|o nemocenském pojištění]] náleží ve výši 50 %; plat stanovený podle odstavce 1 nepřísluší státnímu zaměstnanci, který si úmyslně přivodil dočasnou neschopnost k výkonu služby.
+>
+> (3) Dočasnou neschopností k výkonu služby se pro účely tohoto zákona rozumí uznaná dočasná pracovní neschopnost nebo nařízená karanténa.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=97abc8eac9aab874d1e2 -->
 
 ## ČÁST OSMÁ — INFORMOVÁNÍ A ZASTOUPENÍ STÁTNÍCH ZAMĚSTNANCŮ
 
@@ -3522,6 +4168,76 @@ Kolektivní dohoda na úrovni úřadu nesmí poskytovat horší podmínky než d
 
 **Typicky rozhodné důkazy / podklady:** evidence služební doby (přesčas, noční doba, pohotovost), platový výměr, interní/služební předpisy o odměňování, výpočet nároku podle ZP.
 
+
+<!-- LEGAL-REVISION:BEGIN id=a8a5a2183bd7a1fe3812 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 144 — Obecná ustanovení o platu a odměně za služební pohotovost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Odměňování státních zaměstnanců se řídí zákoníkem práce, není-li stanoveno jinak.
+>
+> (2) Kde se v [[zákoníku práce|zákoníku práce]] používá pojem
+>
+> - a) zaměstnanec, rozumí se tím pro účely tohoto zákona státní zaměstnanec,
+>
+> - b) vedoucí zaměstnanec, rozumí se tím pro účely tohoto zákona představený,
+>
+> - c) zaměstnavatel, rozumí se tím pro účely tohoto zákona služební orgán,
+>
+> - d) pracovní poměr, rozumí se tím pro účely tohoto zákona služební poměr,
+>
+> - e) výkon práce, rozumí se tím pro účely tohoto zákona výkon služby,
+>
+> - f) plat za práci přesčas, rozumí se tím pro účely tohoto zákona plat za službu přesčas,
+>
+> - g) příplatek za práci v sobotu a v neděli, rozumí se tím pro účely tohoto zákona příplatek za službu v sobotu a v neděli,
+>
+> - h) příplatek za noční práci, rozumí se tím pro účely tohoto zákona příplatek za službu v noční době,
+>
+> - i) příplatek za práci ve svátek, rozumí se tím pro účely tohoto zákona příplatek za službu ve svátek,
+>
+> - j) příplatek za práci ve ztíženém pracovním prostředí, rozumí se tím pro účely tohoto zákona příplatek za službu ve ztíženém pracovním prostředí,
+>
+> - k) pracovní pohotovost, rozumí se tím pro účely tohoto zákona služební pohotovost.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a8a5a2183bd7a1fe3812 -->
+
 ### § 145 — Zvláštní ustanovení o platovém tarifu a platových třídách
 
 **Výklad:**
@@ -3584,6 +4300,56 @@ Služební místa státních zaměstnanců se zařazují nejméně do 6. platov�
 
 **Typicky rozhodné důkazy / podklady:** popis služebního místa, systemizace, katalog správních činností (nař. vlády č. 304/2014 Sb.), příloha č. 1 ZSS, doklady o kvalifikačních předpokladech.
 
+
+<!-- LEGAL-REVISION:BEGIN id=a0b616f7a03a9b384d2e generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 145 — Zvláštní ustanovení o platovém tarifu a platových třídách
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) První až pátá platová třída stanovená zákoníkem práce se v případě státních zaměstnanců nepoužijí. Výši platových tarifů s přihlédnutím k povinnostem a omezením při výkonu služby a k jeho významu, způsob jejich určení pro státní zaměstnance, včetně způsobu klasifikace služebních míst platovými třídami, a podmínky pro určení započitatelné praxe stanoví vláda nařízením.
+>
+> (2) Charakteristika platových tříd je uvedena v příloze č. 1 k tomuto zákonu. Vláda na jejím základě stanoví nařízením katalog správních činností a jejich zařazení podle složitosti, odpovědnosti a namáhavosti do jednotlivých platových tříd.
+>
+> (3) Pro nové služební místo státního zaměstnance, na kterém se mají vykonávat činnosti neuvedené v katalogu správních činností, platovou třídu navrhne služební orgán v dohodě s Ministerstvem práce a sociálních věcí a Ministerstvem financí při vypracování návrhu systemizace nebo její změny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a0b616f7a03a9b384d2e -->
+
 ### § 146 — Příplatek za vedení
 
 **Výklad:**
@@ -3628,6 +4394,54 @@ Příplatek za vedení je obligatorní odměnou představeného za výkon vedouc
 
 **Typicky rozhodné důkazy / podklady:** organizační schéma s počtem podřízených, popis a klasifikace služebního místa, systemizace, platový výměr, příloha č. 2 ZSS, nař. vlády č. 304/2014 Sb.
 
+
+<!-- LEGAL-REVISION:BEGIN id=c056b976865f6b6ce0cf generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 146 — Zvláštní ustanovení o příplatku za vedení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Rozpětí příplatků za vedení stanoví příloha č. 2 k tomuto zákonu.
+>
+> (2) Vláda může nařízením stanovit závazná pravidla pro určení konkrétní výše příplatků za vedení v rámci stanoveného rozpětí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c056b976865f6b6ce0cf -->
+
 ### § 147 — Příplatek za službu přesčas u některých představených
 
 **Výklad:**
@@ -3669,6 +4483,52 @@ K **veškeré službě přesčas** je přihlédnuto v platu **představeného, k
 - [ ] Odpovídá platový výměr zařazení do okruhu dle § 147?
 
 **Typicky rozhodné důkazy / podklady:** doklad o funkci (služební orgán / vedoucí zastupitelského úřadu), evidence služební doby, platový výměr, systemizace, vnitřní/služební předpisy o organizaci úřadu.
+
+
+<!-- LEGAL-REVISION:BEGIN id=6448120f4baac8f3587d generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 147 — Zvláštní ustanovení o příplatku za službu přesčas
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> K veškeré službě přesčas je přihlédnuto v platu představeného, který je služebním orgánem nebo vedoucím zastupitelského úřadu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6448120f4baac8f3587d -->
 
 ### § 148 — Zvláštní příplatek
 
@@ -3715,6 +4575,54 @@ Zvláštní příplatek (analogie § 129 ZP) kompenzuje **specifické podmínky 
 **Typicky rozhodné důkazy / podklady:** popis a klasifikace služebního místa, vyhodnocení rizik a kategorizace prací, nař. vlády č. 304/2014 Sb. (příloha č. 6), služební předpis o zvláštním příplatku, evidence skutečného výkonu rizikové služby, platový výměr.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=55ac90e24b866d198f06 generator=2026-07-17.4 source_sha256=34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0 -->
+#### Revizní doplnění k § 148 — Zvláštní ustanovení o zvláštním příplatku
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2014/234-2014 Zákon o státní službě.md`; identifikátor verze: `SB-2014-00234_2026-01-01`; SHA-256: `34e27dcd5f7799d6183124a6e708196cb179c3681db11faa7ab8318dea0f55c0`.
+
+##### Znění ustanovení
+
+> (1) Vláda nařízením stanoví pravidla pro určení konkrétní výše zvláštního příplatku.
+>
+> (2) Služební orgán služebním předpisem stanoví výši zvláštního příplatku pro služební místa ve služebním úřadu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=55ac90e24b866d198f06 -->
 
 ## Synoptická tabulka — kontinuita / odlišnosti vůči zákoníku práce
 
