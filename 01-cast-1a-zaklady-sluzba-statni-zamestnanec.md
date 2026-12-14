@@ -1117,7 +1117,7 @@ Toto pravidlo je v souladu s eurokonformním výkladem směrnice 1999/70/ES o pr
 
 **Konstitutivní akt.** Přijetí je **správním rozhodnutím** — nikoli smlouvou. Je proto přezkoumatelné správními soudy. Spolu s ním se vždy rozhoduje i o zařazení (případně jmenování) — bez zařazení nelze ve službě setrvat.
 
-**Absence nároku (odst. 2).** ZSS výslovně vylučuje subjektivní nárok na přijetí, zařazení nebo jmenování. Tím je vyloučena žaloba na „nucené" zařazení; přípustná zůstává **žaloba na nečinnost** nebo **na zrušení nezákonného rozhodnutí o nepřijetí** — ale nikoli žaloba na vydání rozhodnutí konstitutivně zakládajícího služební poměr. NSS opakovaně potvrdil, že **diskreční pravomoc služebního orgánu** je zde výrazná (rozsudky NSS sp. zn. 4 Ads 19/2018 a další).
+**Absence nároku (odst. 2).** ZSS výslovně vylučuje subjektivní nárok na přijetí, zařazení nebo jmenování. Tím je vyloučena žaloba na „nucené" zařazení; přípustná zůstává **žaloba na nečinnost** nebo **na zrušení nezákonného rozhodnutí o nepřijetí** — ale nikoli žaloba na vydání rozhodnutí konstitutivně zakládajícího služební poměr. NSS opakovaně potvrdil, že **diskreční pravomoc služebního orgánu** je zde výrazná (rozsudek NSS sp. zn. 10 Ads 316/2016, č. 3664/2018 Sb. NSS, a další).
 
 ##### F. Kazuistika
 
@@ -1129,7 +1129,7 @@ Toto pravidlo je v souladu s eurokonformním výkladem směrnice 1999/70/ES o pr
 - *Komentované ustanovení:* § 23 odst. 1 (přijetí a zařazení rozhodnutím služebního orgánu — konstitutivní akt), odst. 2 (na přijetí, zařazení a jmenování není nárok).
 - *Související ustanovení téhož zákona:* § 28 odst. 2 (výběr z 3 nejvhodnějších dohodou služebního orgánu a nadřízeného), § 24 (povinnost výběrového řízení), § 159 a násl. (řízení ve věcech služby).
 - *Související předpisy:* soudní řád správní (žaloba proti rozhodnutí, žaloba na nečinnost); čl. 21 odst. 4 Listiny.
-- *Judikatura:* nosné závěry NSS o výrazné diskreční pravomoci služebního orgánu při přijetí a o absenci nároku na konstitutivní rozhodnutí (např. linie NSS sp. zn. 4 Ads 19/2018 a navazující); Pl.ÚS 21/14 k povaze řízení.
+- *Judikatura:* nosné závěry NSS o výrazné diskreční pravomoci služebního orgánu při přijetí a o absenci nároku na konstitutivní rozhodnutí (např. NSS sp. zn. 10 Ads 316/2016 a navazující); Pl.ÚS 21/14 k povaze řízení.
 
 **4. Subsumpce.** Znak „úspěch ve výběrovém řízení" je naplněn. Znak „nárok na přijetí/zařazení" naplněn NENÍ — § 23 odst. 2 jej výslovně vylučuje. Výběr z 3 nejvhodnějších je diskreční (dohoda dle § 28 odst. 2). Žaloba na „nucené" zařazení je proto nepřípustná; přípustná zůstává žaloba proti nezákonnému rozhodnutí o nepřijetí nebo na nečinnost.
 
